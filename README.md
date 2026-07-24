@@ -31,19 +31,24 @@ In addition to the machine learning models, an interactive Power BI dashboard wa
 
 credit-card-fraud-detection/
 │
-├── data/
-│   └── creditcard.csv
+├── dashboard/
+│   └── dashboard.png
 │
 ├── notebook/
 │   └── Credit_Card_Fraud_Detection.ipynb
 │
-├── dashboard/
-│   ├── Credit_Card_Fraud_Dashboard.pbix
-│   ├── dashboard.pdf
-│   └── dashboard.png
-│
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
+
+## 📂 Dataset
+
+The dataset used in this project is publicly available on Kaggle.
+
+**Dataset:** [Credit Card Fraud Detection Dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+
+> **Note:** The dataset is not included in this repository because of GitHub's file size limits. Download it from the Kaggle link above and update the dataset path in the notebook if necessary before running the project.
+
 ## 📊 Model Performance
 
 | Model | Accuracy | Precision | Recall | F1-Score |
