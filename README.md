@@ -28,7 +28,7 @@ In addition to the machine learning models, an interactive Power BI dashboard wa
 - Jupyter Notebook
 ## 📂 Project Structure
 
-
+```text
 credit-card-fraud-detection/
 │
 ├── dashboard/
@@ -40,7 +40,7 @@ credit-card-fraud-detection/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
+```
 ## 📂 Dataset
 
 The dataset used in this project is publicly available on Kaggle.
